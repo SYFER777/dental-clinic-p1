@@ -1,0 +1,8 @@
+{
+  "name": "Priyam Dentals",
+  "description": "A premium, reassuring dental clinic website focused on patient comfort and trust, featuring bilingual support and high-conversion appointment booking.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
